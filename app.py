@@ -1,6 +1,6 @@
 def assign_technician(ticket: dict, technician: dict) -> tuple[bool, str]:
     """
-    Призначає майстра на нову заявку відповідно до вимоги FR-01 (Варіант 1).
+    Призначає майстра на нову заявку відповідно до вимоги FR-01 (Варіант 1). 
     Повертає кортеж (успіх: bool, повідомлення: str).
     """
     if ticket.get("status") != "new" or ticket.get("technician_id") is not None:
